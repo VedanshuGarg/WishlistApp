@@ -1,0 +1,112 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #f4f7f9;
+  margin: 0;
+  padding: 0;
+}
+
+.app-container {
+  max-width: 600px;
+  margin: auto;
+  padding: 40px 20px;
+  text-align: center;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  color: #3b3b98;
+  margin-bottom: 20px;
+}
+
+.input-section {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+input[type="text"] {
+  padding: 10px;
+  width: 60%;
+  font-size: 16px;
+  border: 2px solid #ddd;
+  border-radius: 6px;
+  outline: none;
+}
+
+input[type="text"]:focus {
+  border-color: #3b3b98;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: #3b3b98;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #2c2c76;
+}
+
+.wishlist-section {
+  text-align: left;
+  margin-top: 20px;
+}
+
+.wishlist-section h2 {
+  color: #444;
+  margin-bottom: 15px;
+}
+
+.wishlist-item {
+  display: flex;
+  align-items: center;
+  background-color: #f0f4f8;
+  padding: 10px 15px;
+  margin: 8px 0;
+  border-radius: 6px;
+  transition: background 0.2s ease;
+}
+
+.wishlist-item:hover {
+  background-color: #e1e9f0;
+}
+
+.wishlist-item input[type="checkbox"] {
+  margin-right: 10px;
+  transform: scale(1.2);
+}
+
+.wishlist-item span {
+  flex-grow: 1;
+  font-size: 18px;
+  color: #333;
+  transition: color 0.3s, text-decoration 0.3s;
+}
+
+.wishlist-item span.struck {
+  text-decoration: line-through;
+  color: #999;
+}
+
+.wishlist-item button {
+  background: transparent;
+  color: #d11a2a;
+  font-size: 20px;
+  padding: 0 10px;
+  border: none;
+  cursor: pointer;
+}
+
+.empty-text {
+  font-style: italic;
+  color: #888;
+  margin-top: 10px;
+}
